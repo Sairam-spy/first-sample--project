@@ -2,7 +2,7 @@ import streamlit as st
 from transformers import BlipProcessor, BlipForConditionalGeneration
 from PIL import Image
 
-st.title("🖼️ Image Caption Generator")
+st.title(" Image Caption Generator")
 
 uploaded_file = st.file_uploader("Upload an image", type=["jpg", "png"])
 if uploaded_file:
